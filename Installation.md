@@ -1,7 +1,7 @@
 ## Windows
 ### Setting up the windows environment to run the bot locally
 1. Install Git in your system from https://git-scm.com.
-2. Install python interpreter for your system from https://python.org.
+2. Install python interpreter in your system from https://python.org.
 3. Clone this repository by running the command in your command prompt `git clone https://github.com/chitranjan01/Flipkart-Bot`.
 4. Enter the Flipkart-Bot directory by running the command in your command prompt `cd Flipkart-Bot`.
 5. Install the python libraries by running the command in your command prompt `pip install -U -r requirements.txt`.
@@ -13,7 +13,6 @@
   4. A window will open. In the Your Section 'Use variables for Your Name' not on system variable section. Click on New.
   5. A Dialog box will open. In the Variable Name Section type 'token'. And in the variable value section paste the token value
   6. Click on ok and ok and ok.
-### OR
 ### Steps to edit the BOT_TOKEN variable in the bot.py
   1. Open the bot.py python file inside any text editor
   2. Search for BOT_TOKEN
@@ -21,3 +20,21 @@
   4. Save the bot.py file
 ### Finally
  Run the bot.py by running the command in command prompt `python bot.py`
+## Linux
+### Setting up the windows environment to run the bot locally
+1. Install Git in your system by running the command in your terminal `apt install git`.
+2. Install python interpreter in your system by running the command in your terminal `apt install python3`.
+3. Clone this repository by running the command in your terminal `git clone https://github.com/chitranjan01/Flipkart-Bot`.
+4. Enter the Flipkart-Bot directory by running the command in your terminal `cd Flipkart-Bot`.
+5. Install the python libraries by running the command in your terminal `pip3 install -U -r requirements.txt`.
+6. Add the token value in the environment variable of your system or Edit the BOT_TOKEN variable in the bot.py.
+### Steps to add the token value in the environment variable of your system:
+  1. Copy the token from the telegram.
+  2. Set the environment variable by running the command in your terminal `export token='your_token'`. For example `export token='5775884958:AAdhfhjjfjjhf'`
+### Steps to edit the BOT_TOKEN variable in the bot.py
+  1. Open the bot.py python file inside any text editor
+  2. Search for BOT_TOKEN
+  3. Paste the token value which you have copied from the telegram right side of the BOT_TOKEN variable
+  4. Save the bot.py file
+### Finally
+ Run the bot.py by running the command in terminal `python3 bot.py`
