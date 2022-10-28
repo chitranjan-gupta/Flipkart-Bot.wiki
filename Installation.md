@@ -2,11 +2,11 @@
 ### Setting up the windows environment to run the bot locally
 1. Install Git in your system from https://git-scm.com.
 2. Install python interpreter for your system from https://python.org.
-3. Clone this repository by running the command in your terminal or command prompt `git clone https://github.com/chitranjan01/Flipkart-Bot`.
-4. Enter the Flipkart-Bot directory by running the command in your terminal or command prompt `cd Flipkart-Bot`
-5. Install the python libraries by running the command in your terminal or command prompt `pip install -r requirements.txt`.
-6. Add the token value in the environment variable of your system in windows or Edit the BOT_TOKEN variable in the bot.py.
-### Steps to add the token value in the environment variable of your system in windows : 
+3. Clone this repository by running the command in your command prompt `git clone https://github.com/chitranjan01/Flipkart-Bot`.
+4. Enter the Flipkart-Bot directory by running the command in your command prompt `cd Flipkart-Bot`.
+5. Install the python libraries by running the command in your command prompt `pip install -U -r requirements.txt`.
+6. Add the token value in the environment variable of your system or Edit the BOT_TOKEN variable in the bot.py.
+### Steps to add the token value in the environment variable of your system: 
   1. Search 'Environment variables'.
   2. Select the first choice 'Edit System Environment Variables for your account'.
   3. A popup box will open. Click on 'Environment Variables'.
@@ -20,4 +20,4 @@
   3. Paste the token value which you have copied from the telegram right side of the BOT_TOKEN variable
   4. Save the bot.py file
 ### Finally
- Run the bot.py by running the command in your terminal or command prompt `python bot.py`
+ Run the bot.py by running the command in command prompt `python bot.py`
