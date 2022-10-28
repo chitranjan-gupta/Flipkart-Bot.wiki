@@ -1,4 +1,5 @@
-## Setting up the environment to run the bot locally
+## Windows
+### Setting up the windows environment to run the bot locally
 1. Install Git in your system from https://git-scm.com.
 2. Install python interpreter for your system from https://python.org.
 3. Clone this repository by running the command in your terminal or command prompt `git clone https://github.com/chitranjan01/Flipkart-Bot`.
