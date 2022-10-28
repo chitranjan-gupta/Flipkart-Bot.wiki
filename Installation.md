@@ -4,8 +4,10 @@
 2. Install python interpreter in your system from https://python.org.
 3. Clone this repository by running the command in your command prompt `git clone https://github.com/chitranjan01/Flipkart-Bot`.
 4. Enter the Flipkart-Bot directory by running the command in your command prompt `cd Flipkart-Bot`.
-5. Install the python libraries by running the command in your command prompt `pip install -U -r requirements.txt`.
-6. Add the token value in the environment variable of your system or Edit the BOT_TOKEN variable in the bot.py.
+5. Create virtual environment by running the command in your command prompt `python -m venv venv`.
+6. Activate virtual environment by running the command in your command prompt `venv\Scripts\activate.bat`.
+7. Install the python libraries by running the command in your command prompt `pip install -U -r requirements.txt`.
+8. Add the token value in the environment variable of your system or Edit the BOT_TOKEN variable in the bot.py.
 ### Steps to add the token value in the environment variable of your system: 
   1. Search 'Environment variables'.
   2. Select the first choice 'Edit System Environment Variables for your account'.
@@ -26,8 +28,10 @@
 2. Install python interpreter in your system by running the command in your terminal `apt install python3`.
 3. Clone this repository by running the command in your terminal `git clone https://github.com/chitranjan01/Flipkart-Bot`.
 4. Enter the Flipkart-Bot directory by running the command in your terminal `cd Flipkart-Bot`.
-5. Install the python libraries by running the command in your terminal `pip3 install -U -r requirements.txt`.
-6. Add the token value in the environment variable of your system or Edit the BOT_TOKEN variable in the bot.py.
+5. Create virtual environment by running the command in your terminal `python3 -m venv venv`.
+6. Activate virtual environment by running the command in your terminal `source venv/bin/activate`.
+7. Install the python libraries by running the command in your terminal `pip3 install -U -r requirements.txt`.
+8. Add the token value in the environment variable of your system or Edit the BOT_TOKEN variable in the bot.py.
 ### Steps to add the token value in the environment variable of your system:
   1. Copy the token from the telegram.
   2. Set the environment variable by running the command in your terminal `export token='your_token'`. For example `export token='5775884958:AAdhfhjjfjjhf'`
@@ -49,9 +53,11 @@
 7. Install required packages by running the command in your Termux terminal `pkg install python3 git libxml2 libxslt -y`.
 8. Clone this repository by running the command in your Termux terminal `git clone https://github.com/chitranjan01/Flipkart-Bot`.
 9. Enter the Flipkart-Bot directory by running the command in your Termux terminal `cd Flipkart-Bot`.
-10. Install the python library wheel by running the command in your Termux terminal `pip3 install -U wheel`.
-11. Install the python libraries by running the command in your Termux terminal `pip3 install -U -r requirements.txt`.
-12. Add the token value in the environment variable of your system or Edit the BOT_TOKEN variable in the bot.py.
+10. Create virtual environment by running the command in your Termux terminal `python3 -m venv venv`.
+11. Activate virtual environment by running the command in your Termux terminal `source venv/bin/activate`.
+12. Install the python library wheel by running the command in your Termux terminal `pip3 install -U wheel`.
+13. Install the python libraries by running the command in your Termux terminal `pip3 install -U -r requirements.txt`.
+14. Add the token value in the environment variable of your system or Edit the BOT_TOKEN variable in the bot.py.
 ### Steps to add the token value in the environment variable of your system:
   1. Copy the token from the telegram.
   2. Set the environment variable by running the command in your terminal `export token='your_token'`. For example `export token='5775884958:AAdhfhjjfjjhf'`
