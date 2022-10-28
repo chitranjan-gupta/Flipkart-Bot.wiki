@@ -22,6 +22,7 @@
   4. Save the bot.py file
 ### Finally
  Run the bot.py by running the command in command prompt `python bot.py`
+Now go and /start the bot in Telegram. If everything went fine, the bot will respond with welcome message.
 ## Linux
 ### Setting up the Linux environment to run the bot locally
 1. Install Git in your system by running the command in your terminal `apt install git`.
@@ -42,6 +43,7 @@
   4. Save the bot.py file
 ### Finally
  Run the bot.py by running the command in terminal `python3 bot.py`
+Now go and /start the bot in Telegram. If everything went fine, the bot will respond with welcome message.
 ## Android
 ### Setting up the Android environment to run the bot locally
 1. Install F-Droid Android Application in your system from https://f-droid.org.
@@ -68,3 +70,4 @@
   4. Save the bot.py file
 ### Finally
  Run the bot.py by running the command in terminal `python3 bot.py`
+Now go and /start the bot in Telegram. If everything went fine, the bot will respond with welcome message.
