@@ -1,4 +1,3 @@
-## Creating Telegram Bot
 1. Open Your Telegram Account.
 2. Search for [BotFather](https://t.me/BotFather).
 3. Open the first choice which have a blue checkmark.
