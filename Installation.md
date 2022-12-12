@@ -13,7 +13,7 @@
   2. Select the first choice 'Edit System Environment Variables for your account'.
   3. A popup box will open. Click on 'Environment Variables'.
   4. A window will open. In the Your Section 'Use variables for Your Name' not on system variable section. Click on New.
-  5. A Dialog box will open. In the Variable Name Section type 'token'. And in the variable value section paste the token value
+  5. A Dialog box will open. In the Variable Name Section type 'BOT_TOKEN'. And in the variable value section paste the token value
   6. Click on ok and ok and ok.
 ### Steps to edit the BOT_TOKEN variable in the bot.py
   1. Open the bot.py python file inside any text editor
@@ -35,7 +35,7 @@ Now go and /start the bot in Telegram. If everything went fine, the bot will res
 8. Add the token value in the environment variable of your system or Edit the BOT_TOKEN variable in the bot.py.
 ### Steps to add the token value in the environment variable of your system:
   1. Copy the token from the telegram.
-  2. Set the environment variable by running the command in your terminal `export token='your_token'`. For example `export token='5775884958:AAdhfhjjfjjhf'`
+  2. Set the environment variable by running the command in your terminal `export BOT_TOKEN='your_token'`. For example `export BOT_TOKEN='5775884958:AAdhfhjjfjjhf'`
 ### Steps to edit the BOT_TOKEN variable in the bot.py
   1. Open the bot.py python file inside any text editor
   2. Search for BOT_TOKEN
@@ -62,7 +62,7 @@ Now go and /start the bot in Telegram. If everything went fine, the bot will res
 14. Add the token value in the environment variable of your system or Edit the BOT_TOKEN variable in the bot.py.
 ### Steps to add the token value in the environment variable of your system:
   1. Copy the token from the telegram.
-  2. Set the environment variable by running the command in your terminal `export token='your_token'`. For example `export token='5775884958:AAdhfhjjfjjhf'`
+  2. Set the environment variable by running the command in your terminal `export BOT_TOKEN='your_token'`. For example `export token='5775884958:AAdhfhjjfjjhf'`
 ### Steps to edit the BOT_TOKEN variable in the bot.py
   1. Open the bot.py python file inside any text editor
   2. Search for BOT_TOKEN
