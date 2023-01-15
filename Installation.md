@@ -13,7 +13,7 @@
   2. Select the first choice 'Edit System Environment Variables for your account'.
   3. A popup box will open. Click on 'Environment Variables'.
   4. A window will open. In the Your Section 'Use variables for Your Name' not on system variable section. Click on New.
-  5. A Dialog box will open. In the Variable Name Section type 'BOT_TOKEN'. And in the variable value section paste the token value
+  5. A Dialog box will open. In the Variable Name Section type 'BOT_TOKEN'. And in the variable value section paste the token value which you have copied from Bot-Father
   6. Click on ok and ok and ok.
 ### Steps to edit the BOT_TOKEN variable in the bot.py
   1. Open the bot.py python file inside any text editor
