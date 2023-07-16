@@ -2,7 +2,7 @@
 ### Setting up the windows environment to run the bot locally
 1. Install Git in your system from https://git-scm.com.
 2. Install python interpreter in your system from https://python.org.
-3. Clone this repository by running the command in your command prompt `git clone https://github.com/chitranjan01/Flipkart-Bot`.
+3. Clone this repository by running the command in your command prompt `git clone https://github.com/chitranjan-gupta/Flipkart-Bot`.
 4. Enter the Flipkart-Bot directory by running the command in your command prompt `cd Flipkart-Bot`.
 5. Create virtual environment by running the command in your command prompt `python -m venv venv`.
 6. Activate virtual environment by running the command in your command prompt `venv\Scripts\activate.bat`.
@@ -27,7 +27,7 @@ Now go and /start the bot in Telegram. If everything went fine, the bot will res
 ### Setting up the Linux environment to run the bot locally
 1. Install Git in your system by running the command in your terminal `apt install git`.
 2. Install python interpreter in your system by running the command in your terminal `apt install python3`.
-3. Clone this repository by running the command in your terminal `git clone https://github.com/chitranjan01/Flipkart-Bot`.
+3. Clone this repository by running the command in your terminal `git clone https://github.com/chitranjan-gupta/Flipkart-Bot`.
 4. Enter the Flipkart-Bot directory by running the command in your terminal `cd Flipkart-Bot`.
 5. Create virtual environment by running the command in your terminal `python3 -m venv venv`.
 6. Activate virtual environment by running the command in your terminal `source venv/bin/activate`.
@@ -53,7 +53,7 @@ Now go and /start the bot in Telegram. If everything went fine, the bot will res
 5. Allow The Installation of Apps from Unknown Source.
 6. Update the packages of Termux Application by running the command inside Termux Application `pkg upgrade -y`.
 7. Install required packages by running the command in your Termux terminal `pkg install python3 git libxml2 libxslt -y`.
-8. Clone this repository by running the command in your Termux terminal `git clone https://github.com/chitranjan01/Flipkart-Bot`.
+8. Clone this repository by running the command in your Termux terminal `git clone https://github.com/chitranjan-gupta/Flipkart-Bot`.
 9. Enter the Flipkart-Bot directory by running the command in your Termux terminal `cd Flipkart-Bot`.
 10. Create virtual environment by running the command in your Termux terminal `python3 -m venv venv`.
 11. Activate virtual environment by running the command in your Termux terminal `source venv/bin/activate`.
